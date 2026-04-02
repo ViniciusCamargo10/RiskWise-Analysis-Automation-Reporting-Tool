@@ -1,0 +1,29 @@
+Obs: Esse projeto tem dados confidenciais então não posso revelar o código do mesmo, obrigado pela compreensão
+
+RiskWise — Analysis, Automation & Reporting Tool
+
+Contexto
+As análises de risco eram realizadas em múltiplas calculadoras isoladas, com processos manuais, alto tempo de execução e maior chance de erros.
+
+Objetivo
+Centralizar e automatizar as calculadoras de avaliação de risco para Brasil, México e Água em uma única plataforma segura e padronizada.
+
+Solução
+Eliminação de macros antigas e processos manuais, com automação completa dos cálculos e geração de relatórios eficientes. A solução libera os cientistas de tarefas repetitivas, gerando economia significativa de staff days.
+
+Resultados
+• Redução drástica do tempo
+• Padronização de relatórios
+• Menor incidência de erros manuais
+
+Aprendizados
+Importância da automação de processos críticos, padronização de regras de cálculo e foco em usabilidade para usuários técnicos.
+
+Stack Tecnológica
+Python
+Data
+Excel
+Reports
+HTML
+CSS
+JavaScript
